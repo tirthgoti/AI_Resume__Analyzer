@@ -3,4 +3,6 @@ __pycache__/
 *.pyc
 resume_analyzer.db
 resumes/
+reports/
 .env
+.streamlit/secrets.toml
