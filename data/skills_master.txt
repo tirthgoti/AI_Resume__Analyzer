@@ -1,0 +1,29 @@
+python
+java
+c++
+sql
+mysql
+sqlite
+fastapi
+flask
+django
+machine learning
+deep learning
+nlp
+pandas
+numpy
+scikit-learn
+tensorflow
+pytorch
+git
+github
+docker
+kubernetes
+aws
+azure
+linux
+power bi
+tableau
+excel
+communication
+leadership
